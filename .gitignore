@@ -1,0 +1,27 @@
+# Node / Build Tools
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+.stylelintcache
+
+# Vite / Production Builds
+# We ignore the assets folder because it is auto-generated on build.
+# This keeps your repo clean and prevents merge conflicts on hashed files.
+assets/
+dist/
+.vite/
+
+# MacOS / Windows / Linux junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# WordPress / PHP Specifics
+# If you use Composer later, ignore the vendor folder
+vendor/
+# Optional: Ignore error logs
+*.log
